@@ -1,24 +1,15 @@
-Responsive Sidebar Web Page
+# HTML, CSS and Bootstrap Exercises
 
-A modern and responsive web page built using HTML5 and CSS3, featuring a fullscreen background layout with a sliding sidebar navigation menu.
-This project demonstrates advanced CSS styling techniques and responsive UI design.
+Collection of beginner HTML, CSS and Bootstrap webpage exercises.
 
-✨ Features
+## Pages
 
-🎨 Fullscreen background image
-📱 Responsive layout
-☰ Hamburger menu toggle
-🧭 Sidebar navigation panel
-🎭 Overlay effects
-🎬 Smooth transitions & animations
-🖱️ Hover effects
-🎯 Icon integration
-📦 Clean layout structure
+- `index.html` — basic HTML/CSS page.
+- `Bootstrap.html` — Bootstrap layout practice.
+- `Subscription-Bootstrap.html` — subscription page exercise.
 
-🎯 Learning Objective
-This project was created to practice:
+Open any HTML file in a browser. Bootstrap resources may require internet access. These are static frontend exercises.
 
-Layout structuring
-Sidebar navigation design
-Advanced CSS styling
-UI/UX fundamentals
+## Author
+
+[Indira Keerthana](https://github.com/IndiraKeerthana)
